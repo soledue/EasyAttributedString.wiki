@@ -1,0 +1,1 @@
+EasyAttributedString makes it easy to create NSAttributedString
